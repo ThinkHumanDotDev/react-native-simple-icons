@@ -81,6 +81,7 @@ export { SiAirserbia, SiAirserbiaHex, SiAirserbiaSlug, SiAirserbiaTitle } from "
 export { SiAirtable, SiAirtableHex, SiAirtableSlug, SiAirtableTitle } from "./icons/SiAirtable.js";
 export { SiAirtel, SiAirtelHex, SiAirtelSlug, SiAirtelTitle } from "./icons/SiAirtel.js";
 export { SiAirtransat, SiAirtransatHex, SiAirtransatSlug, SiAirtransatTitle } from "./icons/SiAirtransat.js";
+export { SiAisdk, SiAisdkHex, SiAisdkSlug, SiAisdkTitle } from "./icons/SiAisdk.js";
 export { SiAjv, SiAjvHex, SiAjvSlug, SiAjvTitle } from "./icons/SiAjv.js";
 export { SiAkamai, SiAkamaiHex, SiAkamaiSlug, SiAkamaiTitle } from "./icons/SiAkamai.js";
 export { SiAkasaair, SiAkasaairHex, SiAkasaairSlug, SiAkasaairTitle } from "./icons/SiAkasaair.js";
@@ -232,6 +233,7 @@ export { SiAsciidoctor, SiAsciidoctorHex, SiAsciidoctorSlug, SiAsciidoctorTitle 
 export { SiAsciinema, SiAsciinemaHex, SiAsciinemaSlug, SiAsciinemaTitle } from "./icons/SiAsciinema.js";
 export { SiAsda, SiAsdaHex, SiAsdaSlug, SiAsdaTitle } from "./icons/SiAsda.js";
 export { SiAseprite, SiAsepriteHex, SiAsepriteSlug, SiAsepriteTitle } from "./icons/SiAseprite.js";
+export { SiAspire, SiAspireHex, SiAspireSlug, SiAspireTitle } from "./icons/SiAspire.js";
 export { SiAssemblyscript, SiAssemblyscriptHex, SiAssemblyscriptSlug, SiAssemblyscriptTitle } from "./icons/SiAssemblyscript.js";
 export { SiAsterisk, SiAsteriskHex, SiAsteriskSlug, SiAsteriskTitle } from "./icons/SiAsterisk.js";
 export { SiAstonmartin, SiAstonmartinHex, SiAstonmartinSlug, SiAstonmartinTitle } from "./icons/SiAstonmartin.js";
@@ -408,6 +410,7 @@ export { SiBrex, SiBrexHex, SiBrexSlug, SiBrexTitle } from "./icons/SiBrex.js";
 export { SiBricks, SiBricksHex, SiBricksSlug, SiBricksTitle } from "./icons/SiBricks.js";
 export { SiBritishairways, SiBritishairwaysHex, SiBritishairwaysSlug, SiBritishairwaysTitle } from "./icons/SiBritishairways.js";
 export { SiBroadcom, SiBroadcomHex, SiBroadcomSlug, SiBroadcomTitle } from "./icons/SiBroadcom.js";
+export { SiBrowserslist, SiBrowserslistHex, SiBrowserslistSlug, SiBrowserslistTitle } from "./icons/SiBrowserslist.js";
 export { SiBruno, SiBrunoHex, SiBrunoSlug, SiBrunoTitle } from "./icons/SiBruno.js";
 export { SiBsd, SiBsdHex, SiBsdSlug, SiBsdTitle } from "./icons/SiBsd.js";
 export { SiBspwm, SiBspwmHex, SiBspwmSlug, SiBspwmTitle } from "./icons/SiBspwm.js";
@@ -919,6 +922,7 @@ export { SiEthiopianairlines, SiEthiopianairlinesHex, SiEthiopianairlinesSlug, S
 export { SiEtihadairways, SiEtihadairwaysHex, SiEtihadairwaysSlug, SiEtihadairwaysTitle } from "./icons/SiEtihadairways.js";
 export { SiEtsy, SiEtsyHex, SiEtsySlug, SiEtsyTitle } from "./icons/SiEtsy.js";
 export { SiEuropeanunion, SiEuropeanunionHex, SiEuropeanunionSlug, SiEuropeanunionTitle } from "./icons/SiEuropeanunion.js";
+export { SiEve, SiEveHex, SiEveSlug, SiEveTitle } from "./icons/SiEve.js";
 export { SiEventstore, SiEventstoreHex, SiEventstoreSlug, SiEventstoreTitle } from "./icons/SiEventstore.js";
 export { SiEvernote, SiEvernoteHex, SiEvernoteSlug, SiEvernoteTitle } from "./icons/SiEvernote.js";
 export { SiEverydotorg, SiEverydotorgHex, SiEverydotorgSlug, SiEverydotorgTitle } from "./icons/SiEverydotorg.js";
@@ -1282,6 +1286,7 @@ export { SiHandm, SiHandmHex, SiHandmSlug, SiHandmTitle } from "./icons/SiHandm.
 export { SiHandshake, SiHandshakeHex, SiHandshakeSlug, SiHandshakeTitle } from "./icons/SiHandshake.js";
 export { SiHandshakeProtocol, SiHandshakeProtocolHex, SiHandshakeProtocolSlug, SiHandshakeProtocolTitle } from "./icons/SiHandshakeProtocol.js";
 export { SiHappycow, SiHappycowHex, SiHappycowSlug, SiHappycowTitle } from "./icons/SiHappycow.js";
+export { SiHaproxy, SiHaproxyHex, SiHaproxySlug, SiHaproxyTitle } from "./icons/SiHaproxy.js";
 export { SiHarbor, SiHarborHex, SiHarborSlug, SiHarborTitle } from "./icons/SiHarbor.js";
 export { SiHarmonyos, SiHarmonyosHex, SiHarmonyosSlug, SiHarmonyosTitle } from "./icons/SiHarmonyos.js";
 export { SiHashcat, SiHashcatHex, SiHashcatSlug, SiHashcatTitle } from "./icons/SiHashcat.js";
@@ -1580,6 +1585,7 @@ export { SiKinsta, SiKinstaHex, SiKinstaSlug, SiKinstaTitle } from "./icons/SiKi
 export { SiKirby, SiKirbyHex, SiKirbySlug, SiKirbyTitle } from "./icons/SiKirby.js";
 export { SiKit, SiKitHex, SiKitSlug, SiKitTitle } from "./icons/SiKit.js";
 export { SiKitsu, SiKitsuHex, SiKitsuSlug, SiKitsuTitle } from "./icons/SiKitsu.js";
+export { SiKitty, SiKittyHex, SiKittySlug, SiKittyTitle } from "./icons/SiKitty.js";
 export { SiKiwix, SiKiwixHex, SiKiwixSlug, SiKiwixTitle } from "./icons/SiKiwix.js";
 export { SiKlarna, SiKlarnaHex, SiKlarnaSlug, SiKlarnaTitle } from "./icons/SiKlarna.js";
 export { SiKleinanzeigen, SiKleinanzeigenHex, SiKleinanzeigenSlug, SiKleinanzeigenTitle } from "./icons/SiKleinanzeigen.js";
@@ -1986,6 +1992,7 @@ export { SiNetlify, SiNetlifyHex, SiNetlifySlug, SiNetlifyTitle } from "./icons/
 export { SiNette, SiNetteHex, SiNetteSlug, SiNetteTitle } from "./icons/SiNette.js";
 export { SiNetto, SiNettoHex, SiNettoSlug, SiNettoTitle } from "./icons/SiNetto.js";
 export { SiNeutralinojs, SiNeutralinojsHex, SiNeutralinojsSlug, SiNeutralinojsTitle } from "./icons/SiNeutralinojs.js";
+export { SiNewapi, SiNewapiHex, SiNewapiSlug, SiNewapiTitle } from "./icons/SiNewapi.js";
 export { SiNewbalance, SiNewbalanceHex, SiNewbalanceSlug, SiNewbalanceTitle } from "./icons/SiNewbalance.js";
 export { SiNewegg, SiNeweggHex, SiNeweggSlug, SiNeweggTitle } from "./icons/SiNewegg.js";
 export { SiNewgrounds, SiNewgroundsHex, SiNewgroundsSlug, SiNewgroundsTitle } from "./icons/SiNewgrounds.js";
@@ -2067,6 +2074,7 @@ export { SiObsidian, SiObsidianHex, SiObsidianSlug, SiObsidianTitle } from "./ic
 export { SiObsstudio, SiObsstudioHex, SiObsstudioSlug, SiObsstudioTitle } from "./icons/SiObsstudio.js";
 export { SiObtainium, SiObtainiumHex, SiObtainiumSlug, SiObtainiumTitle } from "./icons/SiObtainium.js";
 export { SiOcaml, SiOcamlHex, SiOcamlSlug, SiOcamlTitle } from "./icons/SiOcaml.js";
+export { SiOceanbase, SiOceanbaseHex, SiOceanbaseSlug, SiOceanbaseTitle } from "./icons/SiOceanbase.js";
 export { SiOclc, SiOclcHex, SiOclcSlug, SiOclcTitle } from "./icons/SiOclc.js";
 export { SiOclif, SiOclifHex, SiOclifSlug, SiOclifTitle } from "./icons/SiOclif.js";
 export { SiOctanerender, SiOctanerenderHex, SiOctanerenderSlug, SiOctanerenderTitle } from "./icons/SiOctanerender.js";
@@ -2136,6 +2144,7 @@ export { SiOpentofu, SiOpentofuHex, SiOpentofuSlug, SiOpentofuTitle } from "./ic
 export { SiOpentui, SiOpentuiHex, SiOpentuiSlug, SiOpentuiTitle } from "./icons/SiOpentui.js";
 export { SiOpenverse, SiOpenverseHex, SiOpenverseSlug, SiOpenverseTitle } from "./icons/SiOpenverse.js";
 export { SiOpenvpn, SiOpenvpnHex, SiOpenvpnSlug, SiOpenvpnTitle } from "./icons/SiOpenvpn.js";
+export { SiOpenvsx, SiOpenvsxHex, SiOpenvsxSlug, SiOpenvsxTitle } from "./icons/SiOpenvsx.js";
 export { SiOpenwrt, SiOpenwrtHex, SiOpenwrtSlug, SiOpenwrtTitle } from "./icons/SiOpenwrt.js";
 export { SiOpenzeppelin, SiOpenzeppelinHex, SiOpenzeppelinSlug, SiOpenzeppelinTitle } from "./icons/SiOpenzeppelin.js";
 export { SiOpenzfs, SiOpenzfsHex, SiOpenzfsSlug, SiOpenzfsTitle } from "./icons/SiOpenzfs.js";
@@ -3075,6 +3084,7 @@ export { SiTradingview, SiTradingviewHex, SiTradingviewSlug, SiTradingviewTitle 
 export { SiTrae, SiTraeHex, SiTraeSlug, SiTraeTitle } from "./icons/SiTrae.js";
 export { SiTraefikmesh, SiTraefikmeshHex, SiTraefikmeshSlug, SiTraefikmeshTitle } from "./icons/SiTraefikmesh.js";
 export { SiTraefikproxy, SiTraefikproxyHex, SiTraefikproxySlug, SiTraefikproxyTitle } from "./icons/SiTraefikproxy.js";
+export { SiTrafficdotcv, SiTrafficdotcvHex, SiTrafficdotcvSlug, SiTrafficdotcvTitle } from "./icons/SiTrafficdotcv.js";
 export { SiTrailforks, SiTrailforksHex, SiTrailforksSlug, SiTrailforksTitle } from "./icons/SiTrailforks.js";
 export { SiTrainerroad, SiTrainerroadHex, SiTrainerroadSlug, SiTrainerroadTitle } from "./icons/SiTrainerroad.js";
 export { SiTrakt, SiTraktHex, SiTraktSlug, SiTraktTitle } from "./icons/SiTrakt.js";
@@ -3439,6 +3449,7 @@ export { SiZendesk, SiZendeskHex, SiZendeskSlug, SiZendeskTitle } from "./icons/
 export { SiZenn, SiZennHex, SiZennSlug, SiZennTitle } from "./icons/SiZenn.js";
 export { SiZenodo, SiZenodoHex, SiZenodoSlug, SiZenodoTitle } from "./icons/SiZenodo.js";
 export { SiZensar, SiZensarHex, SiZensarSlug, SiZensarTitle } from "./icons/SiZensar.js";
+export { SiZensical, SiZensicalHex, SiZensicalSlug, SiZensicalTitle } from "./icons/SiZensical.js";
 export { SiZerodha, SiZerodhaHex, SiZerodhaSlug, SiZerodhaTitle } from "./icons/SiZerodha.js";
 export { SiZerotier, SiZerotierHex, SiZerotierSlug, SiZerotierTitle } from "./icons/SiZerotier.js";
 export { SiZettlr, SiZettlrHex, SiZettlrSlug, SiZettlrTitle } from "./icons/SiZettlr.js";
@@ -3448,6 +3459,7 @@ export { SiZigbee, SiZigbeeHex, SiZigbeeSlug, SiZigbeeTitle } from "./icons/SiZi
 export { SiZigbee2Mqtt, SiZigbee2MqttHex, SiZigbee2MqttSlug, SiZigbee2MqttTitle } from "./icons/SiZigbee2Mqtt.js";
 export { SiZiggo, SiZiggoHex, SiZiggoSlug, SiZiggoTitle } from "./icons/SiZiggo.js";
 export { SiZilch, SiZilchHex, SiZilchSlug, SiZilchTitle } from "./icons/SiZilch.js";
+export { SiZilliz, SiZillizHex, SiZillizSlug, SiZillizTitle } from "./icons/SiZilliz.js";
 export { SiZillow, SiZillowHex, SiZillowSlug, SiZillowTitle } from "./icons/SiZillow.js";
 export { SiZincsearch, SiZincsearchHex, SiZincsearchSlug, SiZincsearchTitle } from "./icons/SiZincsearch.js";
 export { SiZingat, SiZingatHex, SiZingatSlug, SiZingatTitle } from "./icons/SiZingat.js";
