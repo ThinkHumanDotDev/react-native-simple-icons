@@ -2,7 +2,7 @@ import * as React from "react";
 import { Path, Svg } from "react-native-svg";
 import type { IconProps } from "../types.js";
 
-export const SiTcsHex = "EE3984";
+export const SiTcsHex = "000000";
 export const SiTcsTitle = "Tata Consultancy Services";
 export const SiTcsSlug = "tcs";
 
